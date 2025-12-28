@@ -1,0 +1,24 @@
+{
+  "private": true,
+  "scripts": {
+    "db:push": "dotenvx run --env-file .env -- drizzle-kit push",
+    "db:seed": "dotenvx run --env-file .env -- tsx ./scripts/seed.ts",
+    "dev:services:up": "docker compose up --detach",
+    "dev:services:down": "docker compose down --volumes"
+  },
+  "dependencies": {
+    "drizzle-kit": "1.0.0-beta.6-4414a19",
+    "drizzle-orm": "1.0.0-beta.6-4414a19",
+    "drizzle-seed": "1.0.0-beta.6-4414a19",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "@dotenvx/dotenvx": "^1.51.2",
+    "@types/node": "^24.10.4",
+    "@types/pg": "^8.16.0",
+    "oxfmt": "^0.20.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "packageManager": "pnpm@10.26.2"
+}
